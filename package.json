@@ -1,0 +1,28 @@
+{
+  "name": "ai-image-gen-web-app",
+  "version": "1.0.0",
+  "description": "A web application for generating images using AI.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "body-parser": "^1.19.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.17.1",
+    "form-data": "^4.0.4",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "keywords": [
+    "AI",
+    "image generation",
+    "web application"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}
